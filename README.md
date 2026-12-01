@@ -96,9 +96,9 @@ The `Screenshots` folder contains the network topology and project demonstration
 
 ## 10. Project Files
 
-- Cisco Packet Tracer simulation file: `KARE_Campus_Network.pkt`
-- Project report: `Project Report.docx`
-- Screenshots: `Screenshots/`
+- [Cisco Packet Tracer Simulation](KARE-Campus-Network-Design/KARE_Campus_Network.pkt)
+- [Project Report](KARE-Campus-Network-Design/Project%20Report.docx)
+- [Project Screenshots](Screenshots/)
 
 ## 11. Team Members
 
