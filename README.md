@@ -99,18 +99,18 @@ The `Screenshots` folder contains the network topology and project demonstration
 - [Cisco Packet Tracer Simulation](KARE-Campus-Network-Design/KARE_Campus_Network.pkt)
 - [Project Report](KARE-Campus-Network-Design/Project%20Report.docx)
 - [Project Screenshots](Screenshots/)
-- ## 11. Project Demonstration Video
+
+## 11. Project Demonstration Video
 
 [Watch the KARE Campus Network Demonstration](https://drive.google.com/file/d/1JRkEmBYfl6YxQURxp5wBwBrGJMI76vCn/view?usp=sharing)
-
-## 11. Team Members
+## 12. Team Members
 
 - P. Aishwarya – 99240040304
 - Y. Jaya Chithra – 99240040270
 - P. Manasa – 99240040311
 - N. Naga Bhavani – 99240040296
 
-## 12. Conclusion
+## 13. Conclusion
 
 This project demonstrates a structured campus network design using VLANs, Inter-VLAN Routing, DHCP, DNS, and Web services in Cisco Packet Tracer.
 
